@@ -1,0 +1,4 @@
+[project]
+name = "widget-formatter"
+version = "0.1.0"
+description = "Format widget records for the ACME dashboard"
